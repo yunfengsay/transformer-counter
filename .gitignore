@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+
+# venv / uv
+.venv/
+venv/
+env/
+
+# Training artifacts
+checkpoints/
+data/
+*.log
+train.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
